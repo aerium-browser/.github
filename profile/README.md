@@ -8,14 +8,17 @@
 
 uBlock Origin Lite, floccus and more, on current Chromium.
 
-[**Download**](https://github.com/aerium-browser/aerium-browser-core/releases/latest) &nbsp;&nbsp;|&nbsp;&nbsp; [Website](https://aeriumbrowser.com) &nbsp;&nbsp;|&nbsp;&nbsp; [Source](https://github.com/aerium-browser/aerium-browser-core) &nbsp;&nbsp;|&nbsp;&nbsp; [Donate](https://aeriumbrowser.com/donate/xmr)
+[**Download APK**](https://github.com/aerium-browser/aerium-browser-core/releases/latest) &nbsp;&nbsp;|&nbsp;&nbsp; [Join the closed test](https://github.com/aerium-browser/aerium-browser-core#google-play) &nbsp;&nbsp;|&nbsp;&nbsp; [Website](https://aeriumbrowser.com) &nbsp;&nbsp;|&nbsp;&nbsp; [Source](https://github.com/aerium-browser/aerium-browser-core) &nbsp;&nbsp;|&nbsp;&nbsp; [Donate](https://aeriumbrowser.com/donate/xmr)
 
-<br>
+<a href="https://github.com/aerium-browser/aerium-browser-core#google-play"><img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/main/badges/google-play.png" height="56" alt="Get it on Google Play"></a><br>
+<sub>Closed test, open to everyone.</sub>
 
-<img src="https://aeriumbrowser.com/shots/extensions.webp" width="22%" alt="Extensions">&nbsp;
-<img src="https://aeriumbrowser.com/shots/new-tab.webp" width="22%" alt="New tab">&nbsp;
-<img src="https://aeriumbrowser.com/shots/settings-guard.webp" width="22%" alt="Aerium Guard">&nbsp;
-<img src="https://aeriumbrowser.com/shots/settings-backup.webp" width="22%" alt="Backup and restore">
+<br><br>
+
+<img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/main/screenshots/extensions.webp" width="23%" alt="Desktop extensions on your phone">&nbsp;
+<img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/main/screenshots/tabs.webp" width="23%" alt="Tabs on top, like on a computer">&nbsp;
+<img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/main/screenshots/toolbar.webp" width="23%" alt="Build your own toolbar">&nbsp;
+<img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/main/screenshots/settings-guard.webp" width="23%" alt="Privacy in one tap with Aerium Guard">
 
 <br><br>
 
@@ -26,9 +29,10 @@ Most Android browsers can't run extensions. The few that could stopped following
 | Chrome Web Store extensions | ✗ | ✓ | **✓** |
 | Up to date Chromium | ✓ | ✗ | **✓** |
 | Aerium Guard privacy presets | ✗ | ✗ | **✓** |
+| Toolbar and tabs you set up yourself | ✗ | ✗ | **✓** |
 
 <br>
 
-15k+ downloads &nbsp;·&nbsp; GPLv3 engine &nbsp;·&nbsp; no ads, no investors
+20k+ downloads &nbsp;·&nbsp; GPLv3 engine &nbsp;·&nbsp; no ads, no investors
 
 </div>
