@@ -4,14 +4,18 @@
 
 ### Aerium
 
-**The Android browser that runs real Chrome extensions.**
+**The Android browser that runs Chrome extensions.**
 
 uBlock Origin Lite, floccus and more, on current Chromium.
 
-[**Download APK**](https://github.com/aerium-browser/aerium-browser-core/releases/latest) &nbsp;&nbsp;|&nbsp;&nbsp; [Join the closed test](https://github.com/aerium-browser/aerium-browser-core#google-play) &nbsp;&nbsp;|&nbsp;&nbsp; [Website](https://aeriumbrowser.com) &nbsp;&nbsp;|&nbsp;&nbsp; [Source](https://github.com/aerium-browser/aerium-browser-core) &nbsp;&nbsp;|&nbsp;&nbsp; [Donate](https://aeriumbrowser.com/donate/xmr)
+<a href="https://play.google.com/store/apps/details?id=com.aeriumbrowser.android"><img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/main/badges/google-play.png" height="56" alt="Get it on Google Play"></a>&nbsp;
+<a href="https://github.com/aerium-browser/aerium-browser-core/releases/latest"><img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/main/badges/download-apk.svg" height="56" alt="Download the APK"></a>&nbsp;
+<a href="https://aeriumbrowser.com"><img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/main/badges/website.svg" height="56" alt="Visit the website"></a>
 
-<a href="https://github.com/aerium-browser/aerium-browser-core#google-play"><img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/main/badges/google-play.png" height="56" alt="Get it on Google Play"></a><br>
-<sub>Closed test, open to everyone.</sub>
+<a href="https://github.com/aerium-browser/aerium-browser-core#checked-on-every-release"><img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/badges/exodus.svg" height="22" alt="Exodus Privacy trackers"></a>
+<a href="https://github.com/aerium-browser/aerium-browser-core#checked-on-every-release"><img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/badges/virustotal.svg" height="22" alt="VirusTotal"></a>
+
+<sub>[Source](https://github.com/aerium-browser/aerium-browser-core) &nbsp;·&nbsp; [Donate](https://aeriumbrowser.com/donate/xmr)</sub>
 
 <br><br>
 
