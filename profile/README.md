@@ -41,9 +41,11 @@ Most Android browsers can't run extensions, and many that can fall behind on Chr
 
 **A free password manager from the same team.**
 
-It keeps your passwords, passkeys and two-factor codes on your own devices, with no account.<br>It's out for Windows, and the Android app and the browser extension are on their way.
+It keeps your passwords, passkeys and two-factor codes on your own devices, with no account.<br>It's coming soon to Android, Windows, Linux, macOS and your browser.
 
-Its encryption is quantum-safe, with the latest quantum encryption updates applied as of December 2026.<br>The Android app doesn't even declare the internet permission.<br>On your phone, only Vault Sync, a separate add-on, goes online: to your own devices on local Wi-Fi,<br>to your own server if you set one up, and to vault.aeriumbrowser.com to check the license.
+Its encryption is quantum-safe, with the latest quantum encryption updates applied as of December 2026.<br>The Android app and the Mac app don't even ask for the internet permission.<br>Only Vault Sync, a separate add-on, goes online: to your own devices on local Wi-Fi,<br>to your own server if you set one up, and to vault.aeriumbrowser.com to check the license.
+
+Vault is closed source, which keeps it secure and stops copycats and modified versions.<br>We never recommend installing modified apps, because whoever changes one can easily hide malware in it.<br>Buying Vault Sync helps us protect people's privacy, and it supports the Aerium browser project too.
 
 [vault.aeriumbrowser.com](https://vault.aeriumbrowser.com)
 
@@ -51,7 +53,7 @@ Its encryption is quantum-safe, with the latest quantum encryption updates appli
 
 ### Solid, not popular
 
-We don't run advertising campaigns, and we won't.<br>We aren't trying to make Aerium the most popular browser. We want it to be the most solid one.
+We don't run advertising campaigns, and we won't.<br>We aren't trying to make Aerium the most popular browser. We want it to be the most solid one.<br>We have no official accounts on any social networks.
 
 <br>
 
