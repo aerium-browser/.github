@@ -47,6 +47,12 @@ It keeps your passwords, passkeys and two-factor codes on your own devices, with
 
 <br>
 
+### Solid, not popular
+
+We don't run advertising campaigns, and we won't.<br>We aren't trying to make Aerium the most popular browser. We want it to be the most solid one.
+
+<br>
+
 25k+ downloads &nbsp;·&nbsp; GPLv3 engine &nbsp;·&nbsp; no ads, no investors
 
 </div>
