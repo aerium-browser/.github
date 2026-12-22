@@ -15,7 +15,7 @@ uBlock Origin Lite, floccus and more, on current Chromium.
 <a href="https://github.com/aerium-browser/aerium-browser-core#checked-on-every-release"><img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/badges/exodus.svg" height="22" alt="Exodus Privacy trackers"></a>
 <a href="https://github.com/aerium-browser/aerium-browser-core#checked-on-every-release"><img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/badges/virustotal.svg" height="22" alt="VirusTotal"></a>
 
-<sub>[Source](https://github.com/aerium-browser/aerium-browser-core) &nbsp;·&nbsp; [Donate](https://aeriumbrowser.com/donate/xmr)</sub>
+<sub>[Source](https://github.com/aerium-browser/aerium-browser-core) &nbsp;·&nbsp; [Aerium Vault](https://vault.aeriumbrowser.com) &nbsp;·&nbsp; [Report a bug](mailto:support@aeriumbrowser.com)</sub>
 
 <br><br>
 
@@ -26,7 +26,7 @@ uBlock Origin Lite, floccus and more, on current Chromium.
 
 <br><br>
 
-Most Android browsers can't run extensions. The few that could stopped following Chromium updates. Aerium does both.
+Most Android browsers can't run extensions, and many that can fall behind on Chromium updates. Aerium does both.
 
 |  | Most browsers | Older extension browsers | **Aerium** |
 |---|:---:|:---:|:---:|
@@ -37,6 +37,16 @@ Most Android browsers can't run extensions. The few that could stopped following
 
 <br>
 
-20k+ downloads &nbsp;·&nbsp; GPLv3 engine &nbsp;·&nbsp; no ads, no investors
+### Aerium Vault
+
+**A free password manager from the same team.**
+
+It keeps your passwords, passkeys and two-factor codes on your own devices, with no account.<br>It's out for Windows, and the Android app and the browser extension are on their way.
+
+[vault.aeriumbrowser.com](https://vault.aeriumbrowser.com)
+
+<br>
+
+25k+ downloads &nbsp;·&nbsp; GPLv3 engine &nbsp;·&nbsp; no ads, no investors
 
 </div>
