@@ -43,7 +43,7 @@ Most Android browsers can't run extensions, and many that can fall behind on Chr
 
 It keeps your passwords, passkeys and two-factor codes on your own devices, with no account.<br>It's out for Windows, and the Android app and the browser extension are on their way.
 
-Its encryption is quantum-safe, and the Android app doesn't even declare the internet permission.<br>On your phone, only Vault Sync, a separate add-on, goes online: to your own devices on local Wi-Fi,<br>to your own server if you set one up, and to vault.aeriumbrowser.com to check the license.
+Its encryption is quantum-safe, with the latest quantum encryption updates applied as of December 2026.<br>The Android app doesn't even declare the internet permission.<br>On your phone, only Vault Sync, a separate add-on, goes online: to your own devices on local Wi-Fi,<br>to your own server if you set one up, and to vault.aeriumbrowser.com to check the license.
 
 [vault.aeriumbrowser.com](https://vault.aeriumbrowser.com)
 
