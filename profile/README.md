@@ -41,9 +41,9 @@ Most Android browsers can't run extensions, and many that can fall behind on Chr
 
 **A free password manager from the same team.**
 
-It keeps your passwords, passkeys and two-factor codes on your own devices, with no account.<br>It's coming soon to Android, Windows, Linux, macOS and your browser.
+It keeps your passwords, passkeys and two-factor codes on your own devices, with no account.<br>It's available for Android, Windows, Linux, macOS and your browser.
 
-Its encryption is quantum-safe, with the latest quantum encryption updates applied as of December 2026.<br>The app never connects to the internet, on your phone or your computer:<br>the Android app and the Mac app don't even ask for the permission,<br>the Linux app locks itself out, and the Windows app has no code for connecting.<br>Only Vault Sync, a separate add-on, goes online: to your own devices on local Wi-Fi,<br>to your own server if you set one up, and to vault.aeriumbrowser.com to check the license.
+Its encryption is quantum-safe, with the latest quantum encryption updates applied as of December 2026.<br>The app never connects to the internet, on your phone or your computer:<br>the Android app and the Mac app don't even ask for the permission,<br>the Linux app locks itself out, and the Windows app has no code for connecting.<br>Only Vault Sync, a separate add-on, goes online: to your own devices on local Wi-Fi,<br>to your own server if you set one up, to vault.aeriumbrowser.com to check the license<br>and to dl.aeriumbrowser.com to keep both apps up to date.
 
 We don't recommend the password managers built into browsers.<br>They often open together with your computer, so malware that gets in can read every saved password at once.<br>Aerium Vault is more like a closed box: a separate app with its own lock and quantum-safe encryption.
 
