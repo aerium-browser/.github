@@ -9,7 +9,7 @@
 uBlock Origin Lite, floccus and more, on current Chromium.
 
 <a href="https://play.google.com/store/apps/details?id=com.aeriumbrowser.android"><img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/main/badges/google-play.png" height="56" alt="Get it on Google Play"></a>&nbsp;
-<a href="https://github.com/aerium-browser/aerium-browser-core/releases/latest"><img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/main/badges/download-apk.svg" height="56" alt="Download the APK"></a>&nbsp;
+<a href="https://dl.aeriumbrowser.com/aerium/latest.apk"><img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/main/badges/download-apk.svg" height="56" alt="Download the APK"></a>&nbsp;
 <a href="https://aeriumbrowser.com"><img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/main/badges/website.svg" height="56" alt="Visit the website"></a>
 
 <a href="https://github.com/aerium-browser/aerium-browser-core#checked-on-every-release"><img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/badges/exodus.svg" height="22" alt="Exodus Privacy trackers"></a>
